@@ -12,6 +12,16 @@ Bu yol haritası yön gösterir; güncel görevler GitHub Issues ve Projects üz
 - [ ] Kurumsal hesap ve erişim envanteri
 - [ ] GitHub organizasyonu takım/yetki düzeni
 
+## Şimdi — Project Lab ilk stajyer dönemi
+
+- [x] Program kuralları ve 60 projelik [katalog](https://github.com/ieeetechops/project-lab)
+- [x] Stajyerlerin GitHub hesapları ve GitHub Pages sayfaları
+- [x] Proje seçimi
+- [x] Proje depolarının açılması: [RetryLab](https://github.com/ieeetechops/lab-retrylab), [OfflineForms](https://github.com/ieeetechops/lab-offlineforms), [LaneTrack](https://github.com/ieeetechops/lab-lanetrack)
+- [ ] Eğitim süreci: ADR, iş paketleri (WP) ve dokümantasyon
+- [ ] Proje önerileri ve kabul değerlendirmesi (K0)
+- [ ] Keşif aşaması ve başlangıç ölçümleri (K1)
+
 ## Sırada — Standartlaştırma
 
 - [ ] Yeni proje başlangıç şablonu

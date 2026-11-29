@@ -7,6 +7,7 @@ Bu katalog TechOps tarafından yürütülen veya desteklenen projelerin açık g
 | Proje | Amaç | Durum | Kaynak |
 | --- | --- | --- | --- |
 | TechOps Dokümantasyonu | Teknik hafıza ve çalışma standartları | Aktif | Bu repo |
+| IEEE Project Lab | Öğrenci proje geliştirme programı ve proje kataloğu | Aktif | [project-lab](https://github.com/ieeetechops/project-lab) |
 | Drive Yapılandırması | Dosya, klasör ve paylaşım standardı | Planlama | Dahili çalışma |
 | Üyelik Altyapısı | Üyelik deneyimi ve veri bütünlüğü | Planlama | Eklenecek |
 | HeptaCert Entegrasyonu | Etkinlik verilerini kontrollü aktarmak | Planlama | Eklenecek |

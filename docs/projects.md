@@ -7,6 +7,7 @@ Projelerin güncel kataloğu repodaki [`PROJECTS.md`](https://github.com/ieeetec
 | Proje | Değer | Aşama |
 | --- | --- | --- |
 | TechOps dokümantasyonu | Ortak teknik hafıza | Aktif |
+| IEEE Project Lab | Öğrenci proje programı; ilk dönemde RetryLab, OfflineForms ve LaneTrack | Aktif |
 | Drive yapılandırması | Düzenli dosya ve erişim yapısı | Planlama |
 | Üyelik altyapısı | Tutarlı üyelik deneyimi | Planlama |
 | HeptaCert entegrasyonu | Güvenilir etkinlik verisi | Planlama |
